@@ -43,7 +43,7 @@ table {
 }
 
 html{
-    overflow-x: hidden;
+    /* overflow-x: hidden; */
 }
 
 /* header start */
@@ -143,9 +143,7 @@ color:#000000;
 
 /* browse section start */
 
-.browse{
-  
-}
+
 
 .browse-title{
     display: flex;
@@ -288,13 +286,194 @@ align-items: center;
     color:#B88E2F;
     background-color: #FFFFFF;
 }
-
-
-
-
-
-
-
-
-
 /* products section finish */
+
+/* inspiration-rooms section start */
+.inspiration-rooms{
+    background-color: #FCF8F3;
+    height:670px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+}
+
+.rooms-text-container{
+    display: flex;
+    flex-direction: column;
+    margin-left:50px;
+    margin-top:223px;
+}
+
+.inspiration-title{
+    width: 422px;
+    height:96px;
+    font-size: 40px;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.inspiration-desc{
+    color:#616161;
+    line-height: 1.5;
+    font-size:16px;
+    margin-top:7px;
+    margin-bottom:25px;
+}
+
+.explore-btn{
+    color:#FFFFFF;
+    background-color: #B88E2F;
+    width: 176px;
+    height: 48px;
+    border:none;
+}
+
+.inner-room{
+    width: 404px;
+    height: 582px;
+    margin:44px 24px;
+}
+
+.inner-peace{
+    position: relative;
+}
+
+.over-content{
+    position: absolute;
+    bottom:24px;
+    left:24px;
+}
+
+.living-room{
+    width:372px ;
+    height: 486px;
+    margin-top: 44px;
+    margin-bottom: 48px;
+    
+}
+
+.final-room{
+    margin-top:44px;
+    height: 486px;
+    margin-left: 24px;
+    object-fit: cover;
+}
+
+.rooms{
+    position: relative;
+}
+
+.living-svg{
+    position: absolute;
+    left:345px;
+    bottom:311px;
+    width: 48px;
+    height: 48px;
+    color:#B88E2F;
+    background-color: #FFFFFF;
+    border-radius: 50%;
+    padding:10px;
+    box-shadow: 0 4px 14px 1px rgb(0, 0, 0,0,0.16);
+    border:none;
+}
+
+hr{
+    width: 27px;
+    height: 1px;
+    color:#616161;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 13px;
+}
+
+.over-text{
+    display:flex;
+    flex-direction: row;
+    row-gap:8px;
+    justify-content: flex-start;
+    padding-top:32px;
+    margin-left: 32px;
+    width: 142px;
+}
+
+.over-text-content{
+    background-color: #FFFFFF;
+    opacity:0.7;
+    width: 217px;
+    height:130px;
+    margin:24px 0 44px 24px;
+}
+
+.inner-text,.bedroom{
+    font-size: 16px;
+    line-height:1.5 ;
+    color:#616161;
+}
+
+.inner-name{
+    color:#3A3A3A;
+    font-size:28px;
+    font-weight: bold;
+    line-height: 1.2;
+    margin-top:8px ;
+    margin-left:32px;
+}
+
+.inner-ok{
+    width: 48px;
+    height: 48px;
+    background-color: #B88E2F;
+    border:none;
+    margin-top:105px;
+    }
+
+.over-content{
+    display: flex;
+    flex-direction: row;
+}
+
+.inner-ok-svg{
+    color:#FFFFFF;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* inspiration-rooms section finish */
+
+/* gallery section start */
+.gallery-over{
+   margin-top:67px;
+   display: flex;
+   flex-direction: column;
+   margin-left:525px;
+   width: 356px;
+   height: 86px;
+   gap:8px;
+   
+}
+
+.gallery-text{
+    display: flex;
+    justify-content: center;
+    font-size:20px;
+   line-height: 1.5;
+   font-weight: 600;
+   color: #616161;
+}
+
+.gallery-link{
+    display: flex;
+    justify-content: center;
+    font-size: 40px;
+    font-weight: bold;
+    line-height: 1.2;
+    color:#3A3A3A;
+    text-decoration: none;
+}
+
+
+
+/* gallery section finish */
